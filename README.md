@@ -1,6 +1,10 @@
 # DCIT 201 -Assignment 1(Java)
 **NAME:** Rania Boateng Akoto  
 **Student ID:** 22438775
+-**Repository:**https://github.com/raniaboateng12-blip/dcit201-assignment1-java-22438775 
+
+## AI Usage Statement
+I used AI assistant to help me know how to write in the README and explain some concepts.
 
 ## Repository content
 
@@ -35,6 +39,13 @@ Taxi.java:28: error: getRegistrationNumber() in Taxi cannot override getRegistra
 
 ### Explanation.
 `Vehicle` declares `getRegistrationNumber()`as `public final String getRegistrationNumber()`, so Java prevented the `Taxi` subclass from overriding it. Making the method `final` prevents the Vehicle's registration number from being redefined in subclasses, while letting subclasses read it via `super.getRegistrationNumber()` or `getRegistrationNumber.
+## How to run
+Open a terminal in the `q3-polymorphism` folder and run:
+
+```bash
+javac *.java
+java VehicleTest
+```
 
 
 ## Question 3: Polymorphism.
@@ -74,3 +85,10 @@ NotificationTest.java:3: error: Notification is abstract; cannot be instantiated
 Java blocks that line because `Notification` ia an `abstract` class, so the compiler won't let you instantiate it directly. It acts as a shared blueprint for subclasses which have to supply the real behaviour of `getChannel()` , `isValidRecipient()`, and `getCost()` before an object can exist.
 
 I used an abstract class for `Notification` because all notifications share the same state and core flow, while `Schedule` is an interface because scheduling is only an optional capacity.
+## How to run
+Open a terminal in the `q4-abstraction` folder and run:
+
+```bash
+javac *.java
+java NotificationTest
+```
