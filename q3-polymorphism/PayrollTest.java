@@ -1,3 +1,4 @@
+//Name: Rania Boateng Akoto |ID:22438775  |Question 2
 public class PayrollTest {
        public static void main (String[] args){
         Employee Salaried = new Employee("Akosua Boateng","442261");

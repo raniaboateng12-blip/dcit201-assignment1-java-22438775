@@ -1,3 +1,4 @@
+//Name: Rania Boateng Akoto |ID:22438775  |Question 3
 public class HourlyEmployee extends Employee {
     private double hourlyRate;
     private double hoursWorked;

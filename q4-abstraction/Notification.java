@@ -1,3 +1,4 @@
+//Name: Rania Boateng Akoto |ID:22438775  |Question 4
 public abstract class Notification {
     private final String recipient;
     private final String message;

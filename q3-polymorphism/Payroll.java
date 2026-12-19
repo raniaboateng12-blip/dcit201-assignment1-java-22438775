@@ -1,3 +1,4 @@
+//Name: Rania Boateng Akoto |ID:22438775  |Question 3
 public class Payroll {
     public static double totalPayroll(Employee[]staff){
         double sum = 0.0;
