@@ -28,7 +28,7 @@ Vehicle
 ```text
 Taxi.java:28: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
     public String getRegistrationNumber(){
-                  ^
+                   ^
   overridden method is final
 1 error
 ```
@@ -56,3 +56,21 @@ Open a terminal in the `q3-polymorphism` folder and run:
 javac *.java
 java PayrollTest
 ```
+
+# Q4: Abstraction and Interfaces.
+
+For this part, I built a small notification system to practice abstract classes, inferences and basic polymorphism.
+
+`Notification` is the asbstract base class that holds the recipient and message, handles `send()`, and leaves `getChannel()`, `isValidRecipient()`, and `getCost()` for each channel to define.  `Schedulable` is a separate interface with `schedule(String dateTime)` so only channels that support scheduling have to implement it.
+
+###Trying `new Notification(...)` in `main`
+NotificationTest.java:3: error: Notification is abstract; cannot be instantiated
+          Notification n = new Notification("02487754322", "test");
+                            ^
+1 error
+
+### Explanation.
+
+Java blocks that line because `Notification` ia an `abstract` class, so the compiler won't let you instantiate it directly. It acts as a shared blueprint for subclasses which have to supply the real behaviour of `getChannel()` , `isValidRecipient()`, and `getCost()` before an object can exist.
+
+I used an abstract class for `Notification` because all notifications share the same state and core flow, while `Schedule` is an interface because scheduling is only an optional capacity.
